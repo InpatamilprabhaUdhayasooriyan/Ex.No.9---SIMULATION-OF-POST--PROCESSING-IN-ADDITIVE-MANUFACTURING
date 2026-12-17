@@ -1,6 +1,6 @@
 # Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
+### DATE: 27.10.2026
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -46,9 +46,11 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="1583" height="665" alt="Screenshot 2026-12-17 234051" src="https://github.com/user-attachments/assets/c2341345-dbac-4288-9eb2-2b7258fb4033" />
 
-### Name:
-### Register Number:
+
+### Name:INPATAMILPRABHA U
+### Register Number:212226040192
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
